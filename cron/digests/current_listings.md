@@ -1,13 +1,20 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-11-29 19:28_
-_Active listings: **169** (90-day retention)_
+_Last refreshed: 2026-12-01 00:12_
+_Active listings: **170** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-01
+
+### **🆕 NEW** — Account Executive, Education - NY State (Buffalo, Rochester, Albany) — YONDR
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-11-30
+- **Apply:** https://www.linkedin.com/jobs/view/account-executive-education-ny-state-buffalo-rochester-albany-at-yondr-4496550098
+
 ## 2026-11-29
 
-### **🆕 NEW** — Change Manager — MACHINE LEARNING TECHNOLOGIES LLC
+### Change Manager — MACHINE LEARNING TECHNOLOGIES LLC
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-11-27
 - **Apply:** https://www.linkedin.com/jobs/view/change-manager-at-machine-learning-technologies-llc-4495363300
