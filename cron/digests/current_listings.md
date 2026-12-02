@@ -1,13 +1,25 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-01 00:12_
-_Active listings: **170** (90-day retention)_
+_Last refreshed: 2026-12-02 09:16_
+_Active listings: **172** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-02
+
+### **🆕 NEW** — Change & Experience Consulting Manager/Senior Manager, Industrials Industry — Accenture
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-01
+- **Apply:** https://www.linkedin.com/jobs/view/change-experience-consulting-manager-senior-manager-industrials-industry-at-accenture-4496262426
+
+### **🆕 NEW** — Project Manager 2 — NYS Office of Victim Services
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-01
+- **Apply:** https://www.linkedin.com/jobs/view/project-manager-2-4497033773
+
 ## 2026-12-01
 
-### **🆕 NEW** — Account Executive, Education - NY State (Buffalo, Rochester, Albany) — YONDR
+### Account Executive, Education - NY State (Buffalo, Rochester, Albany) — YONDR
 - **Match:** [██░░░░░░░░] 20% (10/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-11-30
 - **Apply:** https://www.linkedin.com/jobs/view/account-executive-education-ny-state-buffalo-rochester-albany-at-yondr-4496550098
