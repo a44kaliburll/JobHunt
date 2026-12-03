@@ -1,18 +1,50 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-02 09:16_
-_Active listings: **172** (90-day retention)_
+_Last refreshed: 2026-12-03 13:40_
+_Active listings: **178** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-03
+
+### **🆕 NEW** — Director, Digital Growth and Content Marketing — KPMG US
+- **Match:** [███░░░░░░░] 26% (13/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-02
+- **Apply:** https://www.linkedin.com/jobs/view/director-digital-growth-and-content-marketing-at-kpmg-us-4496936572
+
+### **🆕 NEW** — Talent Strategy Senior Manager - Utilities — Accenture
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-01
+- **Apply:** https://www.linkedin.com/jobs/view/talent-strategy-senior-manager-utilities-at-accenture-4496262617
+
+### **🆕 NEW** — Workday Certified HCM Learning Consultant — Accenture
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-01
+- **Apply:** https://www.linkedin.com/jobs/view/workday-certified-hcm-learning-consultant-at-accenture-4496657649
+
+### **🆕 NEW** — Product Marketing Manager, Master's Programs — Accenture
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-02
+- **Apply:** https://www.linkedin.com/jobs/view/product-marketing-manager-master-s-programs-at-accenture-4497627187
+
+### **🆕 NEW** — Product Manager, Master's Programs — Accenture
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-02
+- **Apply:** https://www.linkedin.com/jobs/view/product-manager-master-s-programs-at-accenture-4497626214
+
+### **🆕 NEW** — Manager, Multiplaltform Content and Audience Strategy — Saratoga County Chamber of Commerce
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-01
+- **Apply:** https://www.linkedin.com/jobs/view/manager-multiplaltform-content-and-audience-strategy-at-saratoga-county-chamber-of-commerce-4496246399
+
 ## 2026-12-02
 
-### **🆕 NEW** — Change & Experience Consulting Manager/Senior Manager, Industrials Industry — Accenture
+### Change & Experience Consulting Manager/Senior Manager, Industrials Industry — Accenture
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-01
 - **Apply:** https://www.linkedin.com/jobs/view/change-experience-consulting-manager-senior-manager-industrials-industry-at-accenture-4496262426
 
-### **🆕 NEW** — Project Manager 2 — NYS Office of Victim Services
+### Project Manager 2 — NYS Office of Victim Services
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-01
 - **Apply:** https://www.linkedin.com/jobs/view/project-manager-2-4497033773
