@@ -1,13 +1,25 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-04 19:49_
-_Active listings: **179** (90-day retention)_
+_Last refreshed: 2026-12-05 19:26_
+_Active listings: **181** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-05
+
+### **🆕 NEW** — Director, Learning and CPE Technology — KPMG US
+- **Match:** [███░░░░░░░] 26% (13/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-04
+- **Apply:** https://www.linkedin.com/jobs/view/director-learning-and-cpe-technology-at-kpmg-us-4497590163
+
+### **🆕 NEW** — Instructional Designer II - REMOTE — Ryder System, Inc.
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-03
+- **Apply:** https://www.linkedin.com/jobs/view/instructional-designer-ii-remote-at-ryder-system-inc-4497316423
+
 ## 2026-12-04
 
-### **🆕 NEW** — Field Marketing Manager — Omnicom Precision Marketing
+### Field Marketing Manager — Omnicom Precision Marketing
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Schenectady, NY | **Source:** LinkedIn | **Posted:** 2026-12-04
 - **Apply:** https://www.linkedin.com/jobs/view/field-marketing-manager-at-omnicom-precision-marketing-4489502795
