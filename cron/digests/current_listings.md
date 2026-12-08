@@ -1,13 +1,20 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-06 19:26_
-_Active listings: **182** (90-day retention)_
+_Last refreshed: 2026-12-08 00:39_
+_Active listings: **183** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-08
+
+### **🆕 NEW** — Manager, Enterprise AI Enablement — KPMG US
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-07
+- **Apply:** https://www.linkedin.com/jobs/view/manager-enterprise-ai-enablement-at-kpmg-us-4498641999
+
 ## 2026-12-06
 
-### **🆕 NEW** — Product Manager — EULER
+### Product Manager — EULER
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-05
 - **Apply:** https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626
