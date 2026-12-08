@@ -1,16 +1,36 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-08 00:39_
-_Active listings: **183** (90-day retention)_
+_Last refreshed: 2026-12-08 22:31_
+_Active listings: **187** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
 ## 2026-12-08
 
-### **🆕 NEW** — Manager, Enterprise AI Enablement — KPMG US
+### **🆕 NEW** — Director of Digital & Social Media — Legends Global
+- **Match:** [███░░░░░░░] 26% (13/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-08
+- **Apply:** https://www.linkedin.com/jobs/view/director-of-digital-social-media-at-legends-global-4499463424
+
+### Manager, Enterprise AI Enablement — KPMG US
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-07
 - **Apply:** https://www.linkedin.com/jobs/view/manager-enterprise-ai-enablement-at-kpmg-us-4498641999
+
+### **🆕 NEW** — Director of Quality Improvement and Assurance — Center for Disability Services
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-08
+- **Apply:** https://www.linkedin.com/jobs/view/director-of-quality-improvement-and-assurance-at-center-for-disability-services-4500060005
+
+### **🆕 NEW** — Senior Partner Enablement Manager — Palo Alto Networks Unit 42
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Utica-Rome Area | **Source:** LinkedIn | **Posted:** 2026-12-08
+- **Apply:** https://www.linkedin.com/jobs/view/senior-partner-enablement-manager-at-palo-alto-networks-unit-42-4496865322
+
+### **🆕 NEW** — Multimedia Production Program Manager — NYS Department of Environmental Conservation
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-08
+- **Apply:** https://www.linkedin.com/jobs/view/multimedia-production-program-manager-at-nys-department-of-environmental-conservation-4500017694
 
 ## 2026-12-06
 
