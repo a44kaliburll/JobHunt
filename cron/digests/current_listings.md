@@ -1,13 +1,40 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-08 22:31_
-_Active listings: **187** (90-day retention)_
+_Last refreshed: 2026-12-10 01:38_
+_Active listings: **192** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-10
+
+### **🆕 NEW** — Project Director for Data-Informed Advising, SUNY ASAP | ACE — The State University of New York
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
+- **Apply:** https://www.linkedin.com/jobs/view/project-director-for-data-informed-advising-suny-asap-ace-at-the-state-university-of-new-york-4499626047
+
+### **🆕 NEW** — Marketing Programs Manager — Girl Scouts of Northeastern New York
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
+- **Apply:** https://www.linkedin.com/jobs/view/marketing-programs-manager-at-girl-scouts-of-northeastern-new-york-4498327097
+
+### **🆕 NEW** — Senior Manager, Firmwide Managed Services Marketing — PwC
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-10
+- **Apply:** https://www.linkedin.com/jobs/view/senior-manager-firmwide-managed-services-marketing-at-pwc-4500613412
+
+### **🆕 NEW** — Associate Director of Clinical Product Strategy — Ro
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** New York, NY or Remote | **Source:** RemoteOK | **Posted:** 2026-12-08
+- **Apply:** https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772
+
+### **🆕 NEW** — Partnerships Manager — Deblock
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-09
+- **Apply:** https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786
+
 ## 2026-12-08
 
-### **🆕 NEW** — Director of Digital & Social Media — Legends Global
+### Director of Digital & Social Media — Legends Global
 - **Match:** [███░░░░░░░] 26% (13/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-08
 - **Apply:** https://www.linkedin.com/jobs/view/director-of-digital-social-media-at-legends-global-4499463424
@@ -17,17 +44,17 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-07
 - **Apply:** https://www.linkedin.com/jobs/view/manager-enterprise-ai-enablement-at-kpmg-us-4498641999
 
-### **🆕 NEW** — Director of Quality Improvement and Assurance — Center for Disability Services
+### Director of Quality Improvement and Assurance — Center for Disability Services
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-08
 - **Apply:** https://www.linkedin.com/jobs/view/director-of-quality-improvement-and-assurance-at-center-for-disability-services-4500060005
 
-### **🆕 NEW** — Senior Partner Enablement Manager — Palo Alto Networks Unit 42
+### Senior Partner Enablement Manager — Palo Alto Networks Unit 42
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Utica-Rome Area | **Source:** LinkedIn | **Posted:** 2026-12-08
 - **Apply:** https://www.linkedin.com/jobs/view/senior-partner-enablement-manager-at-palo-alto-networks-unit-42-4496865322
 
-### **🆕 NEW** — Multimedia Production Program Manager — NYS Department of Environmental Conservation
+### Multimedia Production Program Manager — NYS Department of Environmental Conservation
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-08
 - **Apply:** https://www.linkedin.com/jobs/view/multimedia-production-program-manager-at-nys-department-of-environmental-conservation-4500017694
