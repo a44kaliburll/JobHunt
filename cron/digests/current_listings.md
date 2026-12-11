@@ -1,33 +1,60 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-10 01:38_
-_Active listings: **192** (90-day retention)_
+_Last refreshed: 2026-12-11 04:33_
+_Active listings: **197** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-11
+
+### **🆕 NEW** — Director, Workforce Transformation — KPMG US
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
+- **Apply:** https://www.linkedin.com/jobs/view/director-workforce-transformation-at-kpmg-us-4499623475
+
+### **🆕 NEW** — Sales Enablement Manager - US — voize
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Utica-Rome Area | **Source:** LinkedIn | **Posted:** 2026-12-10
+- **Apply:** https://www.linkedin.com/jobs/view/sales-enablement-manager-us-at-voize-4500811775
+
+### **🆕 NEW** — Amazon Marketplace Manager — Hadley Designs
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-10
+- **Apply:** https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828
+
+### **🆕 NEW** — Forward Deployed Product Manager New Verticals — Midstream Health
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-10
+- **Apply:** https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826
+
+### **🆕 NEW** — ðï¸Affiliate Manager Sales Manager Job Code 179582160868857 — Coconut
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-09
+- **Apply:** https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807
+
 ## 2026-12-10
 
-### **🆕 NEW** — Project Director for Data-Informed Advising, SUNY ASAP | ACE — The State University of New York
+### Project Director for Data-Informed Advising, SUNY ASAP | ACE — The State University of New York
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
 - **Apply:** https://www.linkedin.com/jobs/view/project-director-for-data-informed-advising-suny-asap-ace-at-the-state-university-of-new-york-4499626047
 
-### **🆕 NEW** — Marketing Programs Manager — Girl Scouts of Northeastern New York
+### Marketing Programs Manager — Girl Scouts of Northeastern New York
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
 - **Apply:** https://www.linkedin.com/jobs/view/marketing-programs-manager-at-girl-scouts-of-northeastern-new-york-4498327097
 
-### **🆕 NEW** — Senior Manager, Firmwide Managed Services Marketing — PwC
+### Senior Manager, Firmwide Managed Services Marketing — PwC
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-10
 - **Apply:** https://www.linkedin.com/jobs/view/senior-manager-firmwide-managed-services-marketing-at-pwc-4500613412
 
-### **🆕 NEW** — Associate Director of Clinical Product Strategy — Ro
+### Associate Director of Clinical Product Strategy — Ro
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** New York, NY or Remote | **Source:** RemoteOK | **Posted:** 2026-12-08
 - **Apply:** https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772
 
-### **🆕 NEW** — Partnerships Manager — Deblock
+### Partnerships Manager — Deblock
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-09
 - **Apply:** https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786
