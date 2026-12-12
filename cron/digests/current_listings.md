@@ -1,33 +1,45 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-11 04:33_
-_Active listings: **197** (90-day retention)_
+_Last refreshed: 2026-12-12 04:23_
+_Active listings: **199** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-12
+
+### **🆕 NEW** — Higher Education Business Analyst 2 - Testing (Project Assistant) — New York State Higher Education Services Corporation
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
+- **Apply:** https://www.linkedin.com/jobs/view/higher-education-business-analyst-2-testing-project-assistant-at-new-york-state-higher-education-services-corporation-4500489831
+
+### **🆕 NEW** — Director, Customer Services — Elation Health
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-11
+- **Apply:** https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858
+
 ## 2026-12-11
 
-### **🆕 NEW** — Director, Workforce Transformation — KPMG US
+### Director, Workforce Transformation — KPMG US
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
 - **Apply:** https://www.linkedin.com/jobs/view/director-workforce-transformation-at-kpmg-us-4499623475
 
-### **🆕 NEW** — Sales Enablement Manager - US — voize
+### Sales Enablement Manager - US — voize
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Utica-Rome Area | **Source:** LinkedIn | **Posted:** 2026-12-10
 - **Apply:** https://www.linkedin.com/jobs/view/sales-enablement-manager-us-at-voize-4500811775
 
-### **🆕 NEW** — Amazon Marketplace Manager — Hadley Designs
+### Amazon Marketplace Manager — Hadley Designs
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-10
 - **Apply:** https://remoteOK.com/remote-jobs/remote-amazon-marketplace-manager-hadley-designs-1138828
 
-### **🆕 NEW** — Forward Deployed Product Manager New Verticals — Midstream Health
+### Forward Deployed Product Manager New Verticals — Midstream Health
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-10
 - **Apply:** https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826
 
-### **🆕 NEW** — ðï¸Affiliate Manager Sales Manager Job Code 179582160868857 — Coconut
+### ðï¸Affiliate Manager Sales Manager Job Code 179582160868857 — Coconut
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-09
 - **Apply:** https://remoteOK.com/remote-jobs/remote-affiliate-manager-sales-manager-job-code-179582160868857-coconut-1138807
