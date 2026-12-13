@@ -1,18 +1,40 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-12 04:23_
-_Active listings: **199** (90-day retention)_
+_Last refreshed: 2026-12-13 03:04_
+_Active listings: **203** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-13
+
+### **🆕 NEW** — Self-Direction Assistant Director of Education and Training — AIM Services Inc
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Saratoga Springs, NY | **Source:** LinkedIn | **Posted:** 2026-12-12
+- **Apply:** https://www.linkedin.com/jobs/view/self-direction-assistant-director-of-education-and-training-at-aim-services-inc-4501714772
+
+### **🆕 NEW** — Director of ON-RAMP Implementation — Empire State Development
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-11
+- **Apply:** https://www.linkedin.com/jobs/view/director-of-on-ramp-implementation-at-empire-state-development-4501393521
+
+### **🆕 NEW** — Executive Director, AI for NY — New York State Technology Enterprise Corporation (NYSTEC)
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-11
+- **Apply:** https://www.linkedin.com/jobs/view/executive-director-ai-for-ny-at-new-york-state-technology-enterprise-corporation-nystec-4501087037
+
+### **🆕 NEW** — Program Manager-Educational Support Resources — Capital Region BOCES
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-11
+- **Apply:** https://www.linkedin.com/jobs/view/program-manager-educational-support-resources-at-capital-region-boces-4490757226
+
 ## 2026-12-12
 
-### **🆕 NEW** — Higher Education Business Analyst 2 - Testing (Project Assistant) — New York State Higher Education Services Corporation
+### Higher Education Business Analyst 2 - Testing (Project Assistant) — New York State Higher Education Services Corporation
 - **Match:** [██░░░░░░░░] 20% (10/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-09
 - **Apply:** https://www.linkedin.com/jobs/view/higher-education-business-analyst-2-testing-project-assistant-at-new-york-state-higher-education-services-corporation-4500489831
 
-### **🆕 NEW** — Director, Customer Services — Elation Health
+### Director, Customer Services — Elation Health
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-11
 - **Apply:** https://remoteOK.com/remote-jobs/remote-director-customer-services-elation-health-1138858
