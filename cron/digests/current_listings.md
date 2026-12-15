@@ -1,7 +1,7 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-14 02:34_
-_Active listings: **186** (90-day retention)_
+_Last refreshed: 2026-12-15 08:49_
+_Active listings: **182** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
@@ -1052,26 +1052,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-16
 - **Apply:** https://www.linkedin.com/jobs/view/medical-assisting-program-director-at-bryant-stratton-college-4465219596
-
-## 2026-09-15
-
-### Team Manager, Portfolio Management — Pearson
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-15
-- **Apply:** https://www.linkedin.com/jobs/view/team-manager-portfolio-management-at-pearson-4466155840
-
-### Team Manager, Designer — Pearson
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-14
-- **Apply:** https://www.linkedin.com/jobs/view/team-manager-designer-at-pearson-4466118253
-
-### Digital Content Specialist (NY HELPS) #2027-101 — Capital Region BOCES
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-11
-- **Apply:** https://www.linkedin.com/jobs/view/digital-content-specialist-ny-helps-%232027-101-at-capital-region-boces-4466303820
-
-### Albany, NY Global Technical Learning Center Technical Trainer — Applied Materials
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-09
-- **Apply:** https://www.linkedin.com/jobs/view/albany-ny-global-technical-learning-center-technical-trainer-at-applied-materials-4450815526
 
