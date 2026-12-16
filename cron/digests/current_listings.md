@@ -1,23 +1,23 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-16 05:07_
+_Last refreshed: 2026-12-16 20:22_
 _Active listings: **180** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
 ## 2026-12-16
 
-### **🆕 NEW** — Albany, NY Global Technical Learning Center Technical Trainer — Applied Materials
+### Albany, NY Global Technical Learning Center Technical Trainer — Applied Materials
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-16
 - **Apply:** https://www.linkedin.com/jobs/view/albany-ny-global-technical-learning-center-technical-trainer-at-applied-materials-4501107033
 
-### **🆕 NEW** — Associate Director of Advancement Communications — Union College
+### Associate Director of Advancement Communications — Union College
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Schenectady, NY | **Source:** LinkedIn | **Posted:** 2026-12-15
 - **Apply:** https://www.linkedin.com/jobs/view/associate-director-of-advancement-communications-at-union-college-4500749276
 
-### **🆕 NEW** — CRO Manager E Commerce Â — Evolve Digital GmbH
+### CRO Manager E Commerce Â — Evolve Digital GmbH
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-12-14
 - **Apply:** https://remoteOK.com/remote-jobs/remote-cro-manager-e-commerce-a-evolve-digital-gmbh-1138940
