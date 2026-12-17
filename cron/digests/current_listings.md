@@ -1,9 +1,21 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-16 20:22_
-_Active listings: **180** (90-day retention)_
+_Last refreshed: 2026-12-17 17:16_
+_Active listings: **181** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
+
+## 2026-12-17
+
+### **🆕 NEW** — Director, Content Developer — Pearson
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-16
+- **Apply:** https://www.linkedin.com/jobs/view/director-content-developer-at-pearson-4502122119
+
+### **🆕 NEW** — Senior Manager, Content Developer (Clinical) — Pearson
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-17
+- **Apply:** https://www.linkedin.com/jobs/view/senior-manager-content-developer-clinical-at-pearson-4502325589
 
 ## 2026-12-16
 
@@ -1035,11 +1047,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [██░░░░░░░░] 20% (10/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-19
 - **Apply:** https://www.linkedin.com/jobs/view/manager-of-professional-development-at-harris-beach-murtha-4441286584
-
-## 2026-09-17
-
-### Principal Product Manager — DomainTools
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-09-16
-- **Apply:** https://remoteOK.com/remote-jobs/remote-principal-product-manager-domaintools-1137396
 
