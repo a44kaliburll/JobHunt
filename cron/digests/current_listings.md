@@ -1,18 +1,30 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-17 17:16_
-_Active listings: **181** (90-day retention)_
+_Last refreshed: 2026-12-18 16:52_
+_Active listings: **183** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-18
+
+### **🆕 NEW** — Medical Assisting Program Director — Bryant & Stratton College
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-17
+- **Apply:** https://www.linkedin.com/jobs/view/medical-assisting-program-director-at-bryant-stratton-college-4465219596
+
+### **🆕 NEW** — Senior Manager, Sales — Pearson
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-17
+- **Apply:** https://www.linkedin.com/jobs/view/senior-manager-sales-at-pearson-4502484363
+
 ## 2026-12-17
 
-### **🆕 NEW** — Director, Content Developer — Pearson
+### Director, Content Developer — Pearson
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-16
 - **Apply:** https://www.linkedin.com/jobs/view/director-content-developer-at-pearson-4502122119
 
-### **🆕 NEW** — Senior Manager, Content Developer (Clinical) — Pearson
+### Senior Manager, Content Developer (Clinical) — Pearson
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-17
 - **Apply:** https://www.linkedin.com/jobs/view/senior-manager-content-developer-clinical-at-pearson-4502325589
