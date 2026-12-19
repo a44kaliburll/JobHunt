@@ -1,18 +1,30 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-18 16:52_
-_Active listings: **183** (90-day retention)_
+_Last refreshed: 2026-12-19 15:59_
+_Active listings: **184** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-19
+
+### **🆕 NEW** — Self-Direction Education and Training Supervisor — AIM Services Inc
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Saratoga Springs, NY | **Source:** LinkedIn | **Posted:** 2026-12-19
+- **Apply:** https://www.linkedin.com/jobs/view/self-direction-education-and-training-supervisor-at-aim-services-inc-4504359425
+
+### **🆕 NEW** — Director, Brand Content — Barings
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-18
+- **Apply:** https://www.linkedin.com/jobs/view/director-brand-content-at-barings-4502573355
+
 ## 2026-12-18
 
-### **🆕 NEW** — Medical Assisting Program Director — Bryant & Stratton College
+### Medical Assisting Program Director — Bryant & Stratton College
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-17
 - **Apply:** https://www.linkedin.com/jobs/view/medical-assisting-program-director-at-bryant-stratton-college-4465219596
 
-### **🆕 NEW** — Senior Manager, Sales — Pearson
+### Senior Manager, Sales — Pearson
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-17
 - **Apply:** https://www.linkedin.com/jobs/view/senior-manager-sales-at-pearson-4502484363
@@ -1052,11 +1064,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Mexico City, Mexico - Remote | **Source:** RemoteOK | **Posted:** 2026-09-19
 - **Apply:** https://remoteOK.com/remote-jobs/remote-customer-success-manager-mexico-jumpcloud-1137406
-
-## 2026-09-19
-
-### Manager of Professional Development — Harris Beach Murtha
-- **Match:** [██░░░░░░░░] 20% (10/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-19
-- **Apply:** https://www.linkedin.com/jobs/view/manager-of-professional-development-at-harris-beach-murtha-4441286584
 
