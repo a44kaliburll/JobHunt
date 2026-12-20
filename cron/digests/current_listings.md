@@ -1,18 +1,18 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-19 15:59_
-_Active listings: **184** (90-day retention)_
+_Last refreshed: 2026-12-20 16:16_
+_Active listings: **183** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
 ## 2026-12-19
 
-### **🆕 NEW** — Self-Direction Education and Training Supervisor — AIM Services Inc
+### Self-Direction Education and Training Supervisor — AIM Services Inc
 - **Match:** [██░░░░░░░░] 20% (10/50)
 - **Location:** Saratoga Springs, NY | **Source:** LinkedIn | **Posted:** 2026-12-19
 - **Apply:** https://www.linkedin.com/jobs/view/self-direction-education-and-training-supervisor-at-aim-services-inc-4504359425
 
-### **🆕 NEW** — Director, Brand Content — Barings
+### Director, Brand Content — Barings
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-18
 - **Apply:** https://www.linkedin.com/jobs/view/director-brand-content-at-barings-4502573355
@@ -1057,11 +1057,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-09-20
 - **Apply:** https://www.linkedin.com/jobs/view/digital-marketing-strategy-specialist-at-accenture-4468418255
-
-## 2026-09-20
-
-### Customer Success Manager Mexico — JumpCloud
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Mexico City, Mexico - Remote | **Source:** RemoteOK | **Posted:** 2026-09-19
-- **Apply:** https://remoteOK.com/remote-jobs/remote-customer-success-manager-mexico-jumpcloud-1137406
 
