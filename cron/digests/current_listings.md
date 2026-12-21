@@ -1,7 +1,7 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-20 16:16_
-_Active listings: **183** (90-day retention)_
+_Last refreshed: 2026-12-21 20:22_
+_Active listings: **179** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
@@ -1035,26 +1035,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [██░░░░░░░░] 20% (10/50)
 - **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-09-21
 - **Apply:** https://www.linkedin.com/jobs/view/education-programs-manager-at-junior-achievement-of-northeastern-new-york-inc-4469980246
-
-## 2026-09-21
-
-### Quality Assurance Manager (Project Coordinator) — NYS Office of Information Technology Services
-- **Match:** [███░░░░░░░] 32% (16/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-16
-- **Apply:** https://www.linkedin.com/jobs/view/quality-assurance-manager-project-coordinator-at-nys-office-of-information-technology-services-4468250515
-
-### Director of End User Services — Empire State University
-- **Match:** [██░░░░░░░░] 20% (10/50)
-- **Location:** Saratoga Springs, NY | **Source:** LinkedIn | **Posted:** 2026-09-21
-- **Apply:** https://www.linkedin.com/jobs/view/director-of-end-user-services-at-empire-state-university-4469918550
-
-### Advanced Specialist, Experience Design — Pearson
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-15
-- **Apply:** https://www.linkedin.com/jobs/view/advanced-specialist-experience-design-at-pearson-4467769505
-
-### Digital Marketing Strategy Specialist — Accenture
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-09-20
-- **Apply:** https://www.linkedin.com/jobs/view/digital-marketing-strategy-specialist-at-accenture-4468418255
 
