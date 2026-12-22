@@ -1,9 +1,26 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-21 20:22_
-_Active listings: **179** (90-day retention)_
+_Last refreshed: 2026-12-22 18:06_
+_Active listings: **181** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
+
+## 2026-12-22
+
+### **🆕 NEW** — Associate in Teacher Education (NY HELPS), Box OEP-329/64325 — New York State Education Department
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-21
+- **Apply:** https://www.linkedin.com/jobs/view/associate-in-teacher-education-ny-helps-box-oep-329-64325-at-new-york-state-education-department-4505113131
+
+### **🆕 NEW** — Senior Manager, Software Engineering — Freenome
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-21
+- **Apply:** https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343
+
+### **🆕 NEW** — Regional Marketing Manager, Strategy & Transformation — Intuit
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-21
+- **Apply:** https://www.linkedin.com/jobs/view/regional-marketing-manager-strategy-transformation-at-intuit-4505116298
 
 ## 2026-12-19
 
@@ -1028,11 +1045,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 12% (6/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-18
 - **Apply:** https://www.linkedin.com/jobs/view/multimedia-production-program-specialist-2-albany-ny-helps-at-new-york-state-department-of-labor-4469254609
-
-## 2026-09-22
-
-### Education Programs Manager — Junior Achievement of Northeastern New York, Inc.
-- **Match:** [██░░░░░░░░] 20% (10/50)
-- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-09-21
-- **Apply:** https://www.linkedin.com/jobs/view/education-programs-manager-at-junior-achievement-of-northeastern-new-york-inc-4469980246
 
