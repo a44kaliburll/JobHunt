@@ -1,9 +1,16 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-23 18:01_
-_Active listings: **172** (90-day retention)_
+_Last refreshed: 2026-12-24 17:52_
+_Active listings: **171** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
+
+## 2026-12-24
+
+### **🆕 NEW** — Clinical Services Manager - Binghamton, NY (Field Based) — TSP, a Syneos Health company
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Utica, NY | **Source:** LinkedIn | **Posted:** 2026-12-18
+- **Apply:** https://www.linkedin.com/jobs/view/clinical-services-manager-binghamton-ny-field-based-at-tsp-a-syneos-health-company-4482451301
 
 ## 2026-12-22
 
@@ -986,16 +993,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-24
 - **Apply:** https://www.linkedin.com/jobs/view/senior-product-sales-manager-academia-at-clarivate-4453656508
-
-## 2026-09-24
-
-### Senior Program Manager, Workforce Development — Empire State Development
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-23
-- **Apply:** https://www.linkedin.com/jobs/view/senior-program-manager-workforce-development-at-empire-state-development-4442740748
-
-### LearnVantage Mid-Market Client Account Management Senior Manager — Accenture
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-09-24
-- **Apply:** https://www.linkedin.com/jobs/view/learnvantage-mid-market-client-account-management-senior-manager-at-accenture-4471421467
 
