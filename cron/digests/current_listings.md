@@ -1,13 +1,25 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-24 17:52_
-_Active listings: **171** (90-day retention)_
+_Last refreshed: 2026-12-25 17:53_
+_Active listings: **169** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-25
+
+### **🆕 NEW** — Program Manager, Box OSEA-399/40228 — New York State Education Department
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-24
+- **Apply:** https://www.linkedin.com/jobs/view/program-manager-box-osea-399-40228-at-new-york-state-education-department-4506319389
+
+### **🆕 NEW** — Creative Director — Lattice
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-24
+- **Apply:** https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491
+
 ## 2026-12-24
 
-### **🆕 NEW** — Clinical Services Manager - Binghamton, NY (Field Based) — TSP, a Syneos Health company
+### Clinical Services Manager - Binghamton, NY (Field Based) — TSP, a Syneos Health company
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Utica, NY | **Source:** LinkedIn | **Posted:** 2026-12-18
 - **Apply:** https://www.linkedin.com/jobs/view/clinical-services-manager-binghamton-ny-field-based-at-tsp-a-syneos-health-company-4482451301
@@ -971,26 +983,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-26
 - **Apply:** https://www.linkedin.com/jobs/view/artificial-intelligence-internship-program-manager-at-the-state-university-of-new-york-4453716121
-
-## 2026-09-25
-
-### Instructional Designer — Excelsior University
-- **Match:** [████░░░░░░] 44% (22/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-24
-- **Apply:** https://www.linkedin.com/jobs/view/instructional-designer-at-excelsior-university-4470022908
-
-### Exec Director -BI, Data Platforms, and Applied AI — Excelsior University
-- **Match:** [██░░░░░░░░] 20% (10/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-24
-- **Apply:** https://www.linkedin.com/jobs/view/exec-director-bi-data-platforms-and-applied-ai-at-excelsior-university-4458028713
-
-### Director of Holistic Advisement (1 Year Appointment) — The State University of New York
-- **Match:** [██░░░░░░░░] 20% (10/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-24
-- **Apply:** https://www.linkedin.com/jobs/view/director-of-holistic-advisement-1-year-appointment-at-the-state-university-of-new-york-4461330208
-
-### Senior Product Sales Manager (Academia) — Clarivate
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-24
-- **Apply:** https://www.linkedin.com/jobs/view/senior-product-sales-manager-academia-at-clarivate-4453656508
 
