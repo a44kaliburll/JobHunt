@@ -1,18 +1,18 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-25 17:53_
-_Active listings: **169** (90-day retention)_
+_Last refreshed: 2026-12-26 16:56_
+_Active listings: **168** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
 ## 2026-12-25
 
-### **🆕 NEW** — Program Manager, Box OSEA-399/40228 — New York State Education Department
+### Program Manager, Box OSEA-399/40228 — New York State Education Department
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-24
 - **Apply:** https://www.linkedin.com/jobs/view/program-manager-box-osea-399-40228-at-new-york-state-education-department-4506319389
 
-### **🆕 NEW** — Creative Director — Lattice
+### Creative Director — Lattice
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-24
 - **Apply:** https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491
@@ -976,11 +976,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-29
 - **Apply:** https://www.linkedin.com/jobs/view/manager-content-developer-at-pearson-4471592403
-
-## 2026-09-26
-
-### Artificial Intelligence Internship Program Manager — The State University of New York
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-26
-- **Apply:** https://www.linkedin.com/jobs/view/artificial-intelligence-internship-program-manager-at-the-state-university-of-new-york-4453716121
 
