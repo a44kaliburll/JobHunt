@@ -1,9 +1,16 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-26 16:56_
-_Active listings: **168** (90-day retention)_
+_Last refreshed: 2026-12-27 17:28_
+_Active listings: **169** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
+
+## 2026-12-27
+
+### **🆕 NEW** — Staff Machine Learning Scientist (R14406) — Oportun
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-26
+- **Apply:** https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531
 
 ## 2026-12-25
 
