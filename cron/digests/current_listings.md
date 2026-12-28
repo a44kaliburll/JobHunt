@@ -1,13 +1,20 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-27 17:28_
-_Active listings: **169** (90-day retention)_
+_Last refreshed: 2026-12-28 21:37_
+_Active listings: **170** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-28
+
+### **🆕 NEW** — Director-Faculty Development — Excelsior University
+- **Match:** [██░░░░░░░░] 20% (10/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-28
+- **Apply:** https://www.linkedin.com/jobs/view/director-faculty-development-at-excelsior-university-4505598472
+
 ## 2026-12-27
 
-### **🆕 NEW** — Staff Machine Learning Scientist (R14406) — Oportun
+### Staff Machine Learning Scientist (R14406) — Oportun
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Worldwide | **Source:** RemoteOK | **Posted:** 2026-12-26
 - **Apply:** https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531
