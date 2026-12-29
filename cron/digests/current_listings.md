@@ -1,13 +1,20 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-28 21:37_
+_Last refreshed: 2026-12-29 18:59_
 _Active listings: **170** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-29
+
+### **🆕 NEW** — Lean Manager (Upstate NY) — Clark Builders
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-28
+- **Apply:** https://www.linkedin.com/jobs/view/lean-manager-upstate-ny-at-clark-builders-4505821212
+
 ## 2026-12-28
 
-### **🆕 NEW** — Director-Faculty Development — Excelsior University
+### Director-Faculty Development — Excelsior University
 - **Match:** [██░░░░░░░░] 20% (10/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-28
 - **Apply:** https://www.linkedin.com/jobs/view/director-faculty-development-at-excelsior-university-4505598472
@@ -983,11 +990,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-30
 - **Apply:** https://www.linkedin.com/jobs/view/team-manager-experience-design-at-pearson-4472332824
-
-## 2026-09-29
-
-### Manager, Content Developer — Pearson
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-09-29
-- **Apply:** https://www.linkedin.com/jobs/view/manager-content-developer-at-pearson-4471592403
 
