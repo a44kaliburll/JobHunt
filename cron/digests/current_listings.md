@@ -1,13 +1,35 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-29 18:59_
-_Active listings: **170** (90-day retention)_
+_Last refreshed: 2026-12-30 23:12_
+_Active listings: **174** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
+## 2026-12-30
+
+### **🆕 NEW** — Instructional Designer — Excelsior University
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-24
+- **Apply:** https://www.linkedin.com/jobs/view/instructional-designer-at-excelsior-university-4505216698
+
+### **🆕 NEW** — Curriculum & Instructional Designer — Cloud and Things
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-30
+- **Apply:** https://www.linkedin.com/jobs/view/curriculum-instructional-designer-at-cloud-and-things-4505321215
+
+### **🆕 NEW** — Instructional Designer – Specialist Level II — Sligo Software Solutions Inc.
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-30
+- **Apply:** https://www.linkedin.com/jobs/view/instructional-designer-%E2%80%93-specialist-level-ii-at-sligo-software-solutions-inc-4507503532
+
+### **🆕 NEW** — Curriculum & Instructional Designer (L2 Specialist) — Mega Cloud Lab
+- **Match:** [█░░░░░░░░░] 14% (7/50)
+- **Location:** Albany, New York Metropolitan Area | **Source:** LinkedIn | **Posted:** 2026-12-30
+- **Apply:** https://www.linkedin.com/jobs/view/curriculum-instructional-designer-l2-specialist-at-mega-cloud-lab-4506576314
+
 ## 2026-12-29
 
-### **🆕 NEW** — Lean Manager (Upstate NY) — Clark Builders
+### Lean Manager (Upstate NY) — Clark Builders
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Albany, NY | **Source:** LinkedIn | **Posted:** 2026-12-28
 - **Apply:** https://www.linkedin.com/jobs/view/lean-manager-upstate-ny-at-clark-builders-4505821212
