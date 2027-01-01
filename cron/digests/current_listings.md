@@ -1,7 +1,7 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2026-12-31 18:55_
-_Active listings: **173** (90-day retention)_
+_Last refreshed: 2027-01-01 18:57_
+_Active listings: **172** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
 
@@ -998,11 +998,4 @@ Sorted by date first seen, newest first. **NEW** = surfaced in the most recent r
 - **Match:** [█░░░░░░░░░] 14% (7/50)
 - **Location:** Remote | **Source:** RemoteOK | **Posted:** 2026-10-04
 - **Apply:** https://remoteOK.com/remote-jobs/remote-federal-business-development-director-fortanix-1137463
-
-## 2026-10-02
-
-### Manager, Sales Housing & Vendor Operations — Sunrun
-- **Match:** [█░░░░░░░░░] 14% (7/50)
-- **Location:** Flexible / Remote | **Source:** TheMuse | **Posted:** 2026-10-01
-- **Apply:** https://www.themuse.com/jobs/sunrun/manager-sales-housing-vendor-operations
 
