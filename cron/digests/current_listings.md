@@ -1,6 +1,6 @@
 # Job Hunt — Working List
 
-_Last refreshed: 2027-01-01 18:57_
+_Last refreshed: 2027-01-02 17:29_
 _Active listings: **172** (90-day retention)_
 
 Sorted by date first seen, newest first. **NEW** = surfaced in the most recent run.
